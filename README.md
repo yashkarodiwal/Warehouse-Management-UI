@@ -231,7 +231,3 @@ Never commit actual credentials, secret keys, or `.env` files.
 - Historical occupancy records use reproducible synthetic sample data and are not a live reconstruction of every past warehouse transaction.
 - The local development environment uses SQLite. Hosted deployment may use another persistent relational database.
 - JWT tokens are stored in browser local storage.
-
-## License
-
-This project was developed as part of a Warehouse Management System engineering assessment.
