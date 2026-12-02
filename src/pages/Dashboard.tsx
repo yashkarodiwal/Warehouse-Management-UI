@@ -10,6 +10,7 @@ import {
     Tooltip,
 } from "recharts";
 import api from "../services/api";
+import { useAuth } from "../context/AuthContext";
 
 interface DashboardSummary {
     total_locations: number;
@@ -25,6 +26,7 @@ interface HistoryItem {
 }
 
 export default function Dashboard() {
+    const { user } = useAuth();
     const [summary, setSummary] = useState<DashboardSummary | null>(null);
     const [history, setHistory] = useState<HistoryItem[]>([]);
     const [error, setError] = useState("");
@@ -63,7 +65,9 @@ export default function Dashboard() {
         <main className="dashboard-page">
             <div className="dashboard-heading">
                 <div>
-                    <h1>Auditor Dashboard</h1>
+                    <h1>
+                        {user?.role === "ADMIN" ? "Admin Dashboard" : "Auditor Dashboard"}
+                    </h1>
                     <p>Monitor warehouse occupancy and storage utilization.</p>
                 </div>
 
