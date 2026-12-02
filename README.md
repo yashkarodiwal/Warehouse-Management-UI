@@ -4,11 +4,11 @@ A full-stack Warehouse Management System built with React, TypeScript, Django RE
 
 ## Project Links
 
-- **UI Repository:** [Add public GitHub UI repository URL]
-- **API Repository:** [Add public GitHub API repository URL]
-- **Hosted Application:** [Add HTTPS UI URL]
+- **UI Repository:** https://github.com/yashkarodiwal/Warehouse-Management-UI
+- **API Repository:** https://github.com/yashkarodiwal/Warehouse-Management-API
+- **Hosted Application:** https://warehouse-management-system-project.netlify.app/login
 - **Hosted API:** [Add HTTPS API URL]
-- **Login Page:** [Add hosted login URL]
+- **Login Page:** https://warehouse-management-system-project.netlify.app/login
 
 ## Technology Stack
 
